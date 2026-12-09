@@ -1,0 +1,6 @@
+{
+  "name": "Territorio 2027 — Comando Electoral Argentina",
+  "description": "Sistema integral offline-first con Inteligencia Artificial para campañas electorales Argentina 2027: punteros, fiscales de mesa, WhatsApp, mapas territoriales, encuestas, medios locales y análisis predictivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
